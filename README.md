@@ -1,4 +1,4 @@
-# Smart Rehabilitation Glove
+# Smart Gamified Rehabilitation Glove
 
 A wearable rehabilitation glove prototype that turns hand mobility practice and strengthening into game form. Two flex sensors and an MPU6050 control a 4-lane piano tile game: index and middle finger flexation determine tile hits, while wrist tilt switches between lane pairs.
 
